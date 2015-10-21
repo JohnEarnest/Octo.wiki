@@ -12,3 +12,4 @@ Proposed Features/Additions/Improvements:
 - Easier binary export from the browser. Data URIs do not seem to be a workable solution to this.
 - COSMAC VIP waveform export, ideally played directly from browser. Some experiments have been done with this- results have been mixed.
 - COSMAC VIP emulation mode including RCA1802 emulation. This is a very big, complex feature and will need full support in the debugger.
+- Screenshot function in the emulator. Recording GIFs would be nice too if we can pull it off.
