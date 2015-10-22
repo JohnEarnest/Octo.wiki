@@ -13,3 +13,4 @@ Proposed Features/Additions/Improvements:
 - COSMAC VIP waveform export, ideally played directly from browser. Some experiments have been done with this- results have been mixed.
 - COSMAC VIP emulation mode including RCA1802 emulation. This is a very big, complex feature and will need full support in the debugger.
 - Screenshot function in the emulator. Recording GIFs would be nice too if we can pull it off.
+- Toggleable XO-Chip sound support for the embedded Octo frontend. Default should be no sound, as it is now.
